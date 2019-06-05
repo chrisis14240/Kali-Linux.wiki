@@ -10,12 +10,41 @@ Is a Debian-based Linux distribution aimed at advanced Penetration Testing and S
 
 ## Installation 
 
+Firstly, the ISO has to be downloaded, this can be done in the Kali Linux Official page https://www.kali.org/downloads/
+
+![](https://i.imgur.com/LnjCJjz.png)
+
+After booting the image the following screen will be displayed, where the install option will be selected
+
+![](https://i.imgur.com/nmPqYPk.png)
+
+The next step is to select the keyboard map and its language
+
+![](https://i.imgur.com/u4AYGOM.png)
+
+![](https://i.imgur.com/NTfO0G0.png)
+
+Then a domain name must be assigned
+
+![](https://i.imgur.com/kQkWR4G.png)
+
+The root user password is asked
+
+![](https://i.imgur.com/r1iUMdY.png)
+
+Lastly, the disk unit in which the OS will be installed must be specified
+
+![](https://i.imgur.com/BOxON9r.png)
+
 ## Package manager
-Since Kali Linux is based on Debian then its default package manager is dpkg, tool in charge of installing, removing, and providing information about packages through the use of APT (Advanced Package Tool). In the following images it will be presented an example of how to install and remove a package in Kali Linux:
+Since Kali Linux is based on Debian then its default package manager is dpkg, tool in charge of installing, removing, and providing information about packages through the use of APT (Advanced Package Tool). In the following image it will be presented an example of how to update the package lits in Kali Linux:
+
+![](https://i.imgur.com/8b4i3ue.png)
 
 ## Desktop environment
 The default desktop environment used by Kali Linux is GNOME, in charge of launching applications, switching between windows, provide a user-friendly suite and an easy-to-use desktop.
 
+![](https://i.imgur.com/x7PGnBg.png)
 ## Kernel version
 The latest version of Kali Linux kernel is 4.19.13 used in Kali 2019.1 release. Kali Linux is a rolling release distribution, hence its upgrades are frequently released, maybe not with a fixed timeframe but every few months there is a new OS image to use as seen in their latest releases:
 
@@ -56,6 +85,5 @@ https://www.kali.org/kali-linux-releases/
 https://en.wikipedia.org/wiki/Kali_Linux
 
 https://docs.kali.org/introduction/what-is-kali-linux
-
 
 
