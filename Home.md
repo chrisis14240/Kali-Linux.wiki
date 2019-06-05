@@ -8,6 +8,8 @@ Putting in everything into a timeline, the Kali Linux project began quietly in 2
 ## So what is it?
 Is a Debian-based Linux distribution aimed at advanced Penetration Testing and Security Auditing, that is, kali allows its user to use several tools geared towards information security tasks as Penetration Testing, Security research, Computer Forensics, and Reverse Engineering.
 
+## Installation 
+
 ## Package manager
 Since Kali Linux is based on Debian then its default package manager is dpkg, tool in charge of installing, removing, and providing information about packages through the use of APT (Advanced Package Tool). In the following images it will be presented an example of how to install and remove a package in Kali Linux:
 
